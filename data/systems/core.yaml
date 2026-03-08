@@ -1,0 +1,3 @@
+id: sys-core
+name: Core API
+description: The main backend service handling authentication and routing.

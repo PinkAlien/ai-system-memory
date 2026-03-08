@@ -1,0 +1,5 @@
+id: repo-pod-dashboard-api
+system_id: sys-pod-factory
+name: pod-dashboard-api
+url: https://github.com/example/pod-dashboard-api
+language: typescript

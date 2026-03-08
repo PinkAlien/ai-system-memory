@@ -1,0 +1,14 @@
+{
+  "name": "ai-system-memory",
+  "version": "1.0.0",
+  "description": "Hybrid Knowledge & Operational Memory System",
+  "main": "scripts/sync.js",
+  "scripts": {
+    "sync": "node scripts/sync.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "gray-matter": "^4.0.3",
+    "yaml": "^2.6.0"
+  }
+}

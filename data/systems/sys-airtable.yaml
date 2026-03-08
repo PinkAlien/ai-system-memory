@@ -1,0 +1,3 @@
+id: sys-airtable
+name: Airtable data layer
+description: The primary database and source of truth for product and order data.

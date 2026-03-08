@@ -1,0 +1,5 @@
+id: repo-core-api
+system_id: sys-core
+name: ai-core-api
+url: https://github.com/example/ai-core-api
+language: typescript

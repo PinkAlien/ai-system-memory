@@ -1,0 +1,5 @@
+id: repo-pod-factory
+system_id: sys-pod-factory
+name: pod-factory
+url: https://github.com/example/pod-factory
+language: typescript

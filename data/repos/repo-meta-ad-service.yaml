@@ -1,0 +1,5 @@
+id: repo-meta-ad-service
+system_id: sys-meta-ads
+name: meta-ad-service
+url: https://github.com/example/meta-ad-service
+language: typescript

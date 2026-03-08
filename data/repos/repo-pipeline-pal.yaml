@@ -1,0 +1,5 @@
+id: repo-pipeline-pal
+system_id: sys-pod-factory
+name: pipeline-pal
+url: https://github.com/example/pipeline-pal
+language: typescript
